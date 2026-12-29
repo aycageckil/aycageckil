@@ -9,3 +9,9 @@ I am a research assistant in architecture at Düzce University and a doctoral st
 **Working with:** Python, IfcOpenShell, IFC
 
 **Learning:** C#/.NET
+
+**Also working on:** predicting how laser-cut wood strips bend, with Pix2Pix and physical experiments. Manuscript in preparation, summary available on request.
+
+**Research interests:** occupant experience, human–building interaction, public interiority
+
+**Publication:** AI-supported design tools in architectural education, LivenARCH IX, 2025, with D. Gökce
